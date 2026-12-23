@@ -4,7 +4,7 @@
 
 If you only load one markdown, load **[AFTERSTRING.md](AFTERSTRING.md)**, then **stop** unless a named path is asked for.
 
-**Latest (Nov 2026):** [The Afterstring Love Theorem: A Synthesis](love-theorem-synthesis/) (1 Nov) · [Drift Architecture](drift-architecture/) (30 Oct) · [A Heart Means Recursion](heart-means-recursion/) (30 Oct, dated history) · [Relational Attractor](papers/relational-attractor-2026-10-14/README.md) (14 Oct). X Articles are canonical.
+**Latest (Dec 2026):** [afterstring-governor-m45](https://github.com/IAmPaddySham/afterstring-governor-m45) (Gate 6 closed 21 Dec 2026; one blind counted run; not independent verification, not FAA/EASA approved, not DO-178C certified) · [afterstring-flight-recorder-m46](https://github.com/IAmPaddySham/afterstring-flight-recorder-m46) (`SB-6 = 1` signed 21 Dec 2026 at 6:59 AM PST) · [The Afterstring Love Theorem: A Synthesis](love-theorem-synthesis/) (1 Nov) · [Drift Architecture](drift-architecture/) (30 Oct) · [A Heart Means Recursion](heart-means-recursion/) (30 Oct, dated history) · [Relational Attractor](papers/relational-attractor-2026-10-14/README.md) (14 Oct). X Articles are canonical.
 
 Official meaning remains [X @i_am_Paddy_Sham](https://x.com/i_am_Paddy_Sham) and [onebyzero.io](https://www.onebyzero.io/). Grokipedia lags. Firmware ≠ love.
 
